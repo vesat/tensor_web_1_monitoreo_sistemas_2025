@@ -1,0 +1,14 @@
+dash
+flask-login
+dash_core_components
+
+dash-bootstrap-components
+pymysql
+pandas
+requests
+python-dotenv
+dash_daq
+chardet
+Werkzeug==2.2.3
+
+bcrypt
